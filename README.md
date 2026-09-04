@@ -2,15 +2,12 @@
 
 ### Full-Stack Developer | Go Backend Developer
 
-I’m a software engineering student and full-stack developer passionate about
+I’m a software engineer and full-stack developer passionate about
 building practical, scalable, and user-friendly applications.
 
 I enjoy working across the stack — from creating responsive interfaces
 with React to building APIs, authentication systems, and backend services
 with Go and Node.js.
-
-I'm constantly learning, building projects, and improving my understanding
-of software engineering and system design.
 
 ---
 
@@ -76,13 +73,11 @@ of software engineering and system design.
 
 ## 💻 What I'm Currently Working On
 
-* 🚀 Building backend projects with Go
 * 🌐 Building and improving REST APIs
-* 🔐 Learning and implementing authentication systems
+* 🚀 Building backend projects with Go
 * 🐍 Learning Python for Data Science & Machine Learning
 * 🦀 Exploring Rust and Tauri
-* 📚 Improving my software engineering and system design skills
-* 🏗️ Building GID.com — Coming Soon
+* 🏗️ Building GIDA.com — Coming Soon
 
 ---
 
@@ -93,45 +88,11 @@ of software engineering and system design.
 A command-line tool built with **Go** that makes installing Go CLI tools
 easier.
 
-Instead of requiring users to remember full GitHub module paths, GoGet
-allows developers to search for and install CLI tools by name.
-
-```bash
-goget hugo
-goget k6
-goget buf
-goget golangci-lint
-```
-
-GoGet searches GitHub for matching Go repositories, ranks results by
-popularity and recency, provides an interactive selection menu when
-multiple results are found, detects possible typos, and caches resolved
-tools for faster future installations.
-
-It also includes a profile system for saving, importing, exporting,
-sharing, and publishing collections of Go tools.
-
-**Built with:**
-
-* Go
-* Go Standard Library
-* GitHub REST API
-* CLI
-* JSON-based local storage
-
 🔗 [View GoGet](https://github.com/kehindetemple/goget)
 
 ---
 
 ### 🔐 Go Authentication System
-
-Authentication API built with:
-
-* Go
-* Fiber
-* MongoDB
-* bcrypt
-* JWT
 
 Features:
 
@@ -144,23 +105,13 @@ Features:
 
 ---
 
-### 🧮 Calculator API
-
-A REST API built with Go featuring:
-
-* Arithmetic operations
-* Error handling
-* Rate limiting
-* HTTP endpoints
-* Frontend integration
-
 ---
 
-## 🏗️ GID.com
+## 🏗️ GIDA.com
 
 ### Founder & CEO — GID.com
 
-GID.com is an upcoming project currently in development.
+GIDA.com is an upcoming project currently in development.
 
 🚧 **Status: In Progress**
 
@@ -168,17 +119,9 @@ More details coming soon.
 
 ---
 
-## 🎯 My Goal
-
-To become a strong software engineer capable of building complete,
-secure, scalable applications from frontend to backend.
-
----
-
 ## 📫 Connect With Me
 
 * GitHub: [Kehinde Temple](https://github.com/kehindetemple)
-* Portfolio: Coming soon
 * LinkedIn: https://www.linkedin.com/in/victor-ken-54ba38428/
 * Gmail: [templeken0@gmail.com](mailto:templeken0@gmail.com)
 
