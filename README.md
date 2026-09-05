@@ -124,6 +124,7 @@ More details coming soon.
 * GitHub: [Kehinde Temple](https://github.com/kehindetemple)
 * LinkedIn: https://www.linkedin.com/in/victor-ken-54ba38428/
 * Gmail: [templeken0@gmail.com](mailto:templeken0@gmail.com)
+* portfolio : sege-ken01.vercel.app
 
 ---
 
