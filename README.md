@@ -2,7 +2,7 @@
 
 ### A system developer
 
-I’m a  full-stack developer passionate about
+I’m a  developer passionate about
 building practical, scalable, and user-friendly applications.
 
 I enjoy working across the stack — from creating responsive interfaces
