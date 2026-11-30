@@ -2,7 +2,7 @@
 
 ### Full-Stack Developer | Go Backend Developer
 
-I’m a software engineer and full-stack developer passionate about
+I’m a  full-stack developer passionate about
 building practical, scalable, and user-friendly applications.
 
 I enjoy working across the stack — from creating responsive interfaces
