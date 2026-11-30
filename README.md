@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Kehinde Temple
 
-### Full-Stack Developer | Go Backend Developer
+### A system developer
 
 I’m a  full-stack developer passionate about
 building practical, scalable, and user-friendly applications.
@@ -70,7 +70,6 @@ with Go and Node.js.
 
 ## 💻 What I'm Currently Working On
 
-* 🌐 Building and improving REST APIs
 * 🚀 Building backend projects with Go
 * 🐍 Learning Python for Data Science & Machine Learning
 * 🏗️ Building GIDA.com — Coming Soon
